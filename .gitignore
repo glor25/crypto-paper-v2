@@ -1,0 +1,10 @@
+﻿.venv/
+.pip_cache/
+.hf_cache/
+data/
+logs/
+*.session
+*.session-journal
+.env
+__pycache__/
+*.pyc
